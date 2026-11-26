@@ -21,18 +21,15 @@ An end-to-end Data Analytics project analyzing **96,470 delivered e-commerce ord
 ## Executive Dashboard Previews
 
 ### Page 1: Delivery & Logistics SLA Overview
-![Delivery & Logistics SLA Overview](page1_delivery_sla.png)
+![Delivery & Logistics SLA Overview](Dashboard%20Screenshot/page1_delivery_sla.png)
 
 ### Page 2: Customer Satisfaction & Escalation Analysis
-![Customer Satisfaction & Escalation Analysis](page2_customer_satisfaction.png)
+![Customer Satisfaction & Escalation Analysis](Dashboard%20Screenshot/page2_customer_satisfaction.png)
 
 ---
 
 ## Repository Structure
 * `01_olist_data_cleaning_eda.ipynb` — Jupyter Notebook for data cleaning, merging, and SLA metric engineering.
-* `02_olist_business_insights.sql` — MySQL queries for SLA breach, review impact, category, and state-level root-cause analysis.
-* `03_Olist_Ecommerce_Delivery_CSAT_Dashboard.pbix` — Interactive Power BI dashboard file.
-* `page1_delivery_sla.png` & `page2_customer_satisfaction.png` — Dashboard visual exports.
 * `02_olist_business_insights.sql` — MySQL queries for SLA breach, review impact, category, and state-level root-cause analysis.
 * `03_Olist_Ecommerce_Delivery_CSAT_Dashboard.pbix` — Interactive Power BI dashboard file.
 * `page1_delivery_sla.png` & `page2_customer_satisfaction.png` — Dashboard visual exports.
