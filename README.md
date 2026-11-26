@@ -29,7 +29,7 @@ An end-to-end Data Analytics project analyzing **96,470 delivered e-commerce ord
 ---
 
 ## Repository Structure
-* `01_olist_data_cleaning_eda.ipynb` — Jupyter Notebook for data cleaning, merging, and SLA metric engineering.
-* `02_olist_business_insights.sql` — MySQL queries for SLA breach, review impact, category, and state-level root-cause analysis.
-* `03_Olist_Ecommerce_Delivery_CSAT_Dashboard.pbix` — Interactive Power BI dashboard file.
+* `_olist_data_cleaning_eda.ipynb` — Jupyter Notebook for data cleaning, merging, and SLA metric engineering.
+* `_olist_business_insights.sql` — MySQL queries for SLA breach, review impact, category, and state-level root-cause analysis.
+* `_Olist_Ecommerce_Delivery_CSAT_Dashboard.pbix` — Interactive Power BI dashboard file.
 * `page1_delivery_sla.png` & `page2_customer_satisfaction.png` — Dashboard visual exports.
